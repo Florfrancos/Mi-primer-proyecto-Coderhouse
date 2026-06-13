@@ -1,0 +1,71 @@
+/* Fondo general de la página */
+body {
+    font-family: Tahoma, sans-serif;
+    background-color: #e9c8e3ad;
+    margin: 0%; 
+}
+
+/* Menú de navegación */
+header {
+    font-family: google fonts, sans-serif   ;
+    background-color: #b5dff738;
+}
+
+/* Títulos generales */
+h1 {
+    background-color: #9a21bbba; 
+    font-size: 2.5rem;  
+    color: #ffffff; 
+    font-size: 2.5rem; 
+    margin-bottom: 1rem;
+}
+
+/* Subtítulos */
+H2 {
+    color: #7821bb; 
+    font-size: 1.5rem; 
+    margin-bottom: 0.5rem;
+}
+
+/*artículos o secciones de contenido */ 
+article {
+    font-size: 1 rem; 
+    padding: 1rem; 
+}
+
+/*textos generales*/
+p {
+    color: #060606; 
+    line-height: 1.6;
+    font-size: 16px; 
+    margin-bottom: 1rem;
+}
+
+/*footer*/
+footer {
+    background-color: #b5dff738;
+    text-align: left;
+    padding: 1rem;
+    font-size: 0.9rem;
+    color: #333;
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    flex: 1;
+}
